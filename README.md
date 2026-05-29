@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Gabriel Wenceslau</h1>
 
 <p align="center">
-  🤖 AI Student | 💻 Developer | 🚀 Tech Enthusiast
+  🤖 AI & Systems Developer | 💻 Developer | 🚀 Tech Enthusiast
 </p>
 
 ---
@@ -25,16 +25,17 @@
 ![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus)
 ![C#](https://img.shields.io/badge/-CSharp-239120?style=for-the-badge&logo=csharp)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
 
 ### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react)
 
-### ⚙️ Tools & Environment
+### ⚙️ Technologies & Tools
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
+![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=for-the-badge&logo=gitlab)
 ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=for-the-badge&logo=windows)
 ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visualstudiocode)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git)
 
 ---
 
@@ -50,3 +51,4 @@
 ## 📬 Contact
 
 📧 Email: **wenceslaugabriel10@gmail.com**
+```
