@@ -1,54 +1,105 @@
-<h1 align="center">Hi there 👋, I'm Gabriel Wenceslau</h1>
+ <div align="center">
 
-<p align="center">
-  🤖 AI & Systems Developer | 💻 Developer | 🚀 Tech Enthusiast
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08080d,100:171923&height=120&section=header"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Gabriel+Wenceslau;AI+%26+Systems+Developer;Building+ideas+into+reality."/>
 
-## 🚀 About Me
+<p><samp>Artificial Intelligence Student · Developer · Tech Enthusiast</samp></p>
 
-- 🎓 Student of Artificial Intelligence at UniAcademia
-- ⚙️ Focused on building efficient systems and smart solutions
-- 🧠 Strong interest in algorithms, logic and problem solving
-- 💡 I enjoy turning complex ideas into clean and functional code
-- 🖥️ Daily environment: Windows + Visual Studio Code
+</div>
 
-> "If you're not failing, you're not growing."
+<h3 align="center">🚀 About Me</h3>
 
----
+<img align="right" width="180" src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif"/>
 
-## 🛠️ My Tech Stack
+name: Gabriel Wenceslau
+username: Snas0
+education: Artificial Intelligence
+university: UniAcademia
 
-### 💻 Languages
-![C](https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus)
-![C#](https://img.shields.io/badge/-CSharp-239120?style=for-the-badge&logo=csharp)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python)
+interests:
+  - Artificial Intelligence
+  - Software Engineering
+  - Algorithms & Logic
+  - Systems Development
 
-### 🌐 Frontend
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react)
+environment:
+  os: Windows
+  editor: Visual Studio Code
 
-### ⚙️ Technologies & Tools
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
-![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=for-the-badge&logo=gitlab)
-![Windows](https://img.shields.io/badge/-Windows-0078D6?style=for-the-badge&logo=windows)
-![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=for-the-badge&logo=visualstudiocode)
+currently:
+  learning: AI & Software Development
+  building: Efficient Systems
+  improving: Problem Solving
 
----
+<br clear="right"/>
 
-## 📊 GitHub Stats
+"If you're not failing, you're not growing."
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Snas0&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snas0&layout=compact&theme=tokyonight" />
-</p>
+<h3 align="center">⚙️ Tech Stack</h3>
 
----
+<div align="center">
 
-## 📬 Contact
+Languages
 
-📧 Email: **wenceslaugabriel10@gmail.com**
-```
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,python,javascript&theme=dark"/>
+
+<br/>
+
+Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
+
+<br/>
+
+Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,windows,vscode&theme=dark"/>
+
+</div>
+
+<h3 align="center">📊 GitHub Statistics</h3>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Snas0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Snas0&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Snas0&theme=transparent&hide_border=true&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=999999&dates=777777"/>
+
+</div>
+
+<h3 align="center">📈 Contribution Activity</h3>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Snas0&bg_color=0d1117&color=999999&line=ffffff&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+<h3 align="center">🤝 Connect With Me</h3>
+
+<div align="center">
+
+<a href="https://github.com/Snas0">
+<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:wenceslaugabriel10@gmail.com">
+<img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<samp>Building. Learning. Improving.</samp>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171923,100:08080d&height=90&section=footer"/>
+
+</div>
